@@ -30,5 +30,20 @@ O menu com opções como "Logout" "Fechar" e "About" será exibido ao clicar no 
 
 ![image](https://github.com/user-attachments/assets/7befbe7b-5328-4413-b716-feaca2d72b6d)
 
+# **Novo campo**
+
+Para criar um novo campo é necessário clicar no primeiro botão do canto inferior direito, com o símbolo de mais (+).
+Ao selecionar aparecerá uma janela na extremidade inferior da tela.
+
+![image](https://github.com/user-attachments/assets/9cccac0f-be29-45ac-81f5-09aaf071105b)
+
+Após escolher um nome para o campo basta clicar em "Novo campo" e o mesmo aparecerá na sua aba "Campos". 
+
+Ao abrir o campo que acabou de ser criado aparecerá uma tela vazia com somente um botão de adicionar no canto inferior direito. 
+
+![image](https://github.com/user-attachments/assets/f058b040-ffc7-4c57-b7e3-2f6e8549aa23)
+
+
+
 
 
