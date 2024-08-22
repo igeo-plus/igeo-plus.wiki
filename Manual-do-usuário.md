@@ -58,5 +58,5 @@ Por fim, basta selecionar "Novo ponto" no fim da página e será adicionado
 
 ![image](https://github.com/user-attachments/assets/5130e1c1-f472-4c89-a0a7-c400610d4440)
 
-
+É possível observar uma estrela logo a frente da parada de campo adicionada, clicando na mesma favoritaremos esse ponto, e aparecerá na aba "Pontos favoritados" que foi comentada acima. 
 
