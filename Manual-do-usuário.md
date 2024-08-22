@@ -45,8 +45,18 @@ Ao clicar no botão de adicionar teremos algumas opções que devem ser preenchi
 ![image](https://github.com/user-attachments/assets/24dfb0a6-8bb7-4e6d-b5b4-633c76505c94)
 ![image](https://github.com/user-attachments/assets/e9275069-e119-45d2-b318-eb0e6a37a14c)
 
+### Novo ponto
 
+- Nome: O Nome que você que adicionar nesse ponto, por exemplo "Primeira parada - trabalho de campo"
+- Descrição: A descrição desse ponto, por exemplo algum observação que deve ser anotada nesta parada.
+- Localização: Para localização você tem duas opções, pegar a localização de forma automática ou definir manualmente o ponto de interesse.
+- Fotos: Por fim, basta tirar a foto do que foi observado, analisado ou qualquer objeto que queiram destacar. 
 
+![image](https://github.com/user-attachments/assets/48c7cea1-6aa3-4b05-83b4-274fd281b05d)
+
+Por fim, basta selecionar "Novo ponto" no fim da página e será adicionado
+
+![image](https://github.com/user-attachments/assets/5130e1c1-f472-4c89-a0a7-c400610d4440)
 
 
 
