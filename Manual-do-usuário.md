@@ -42,7 +42,7 @@ Após escolher um nome para o campo basta clicar em "Novo campo" e o mesmo apare
 Ao abrir o campo que acabou de ser criado será possível ver uma tela vazia com somente um botão de adicionar no canto inferior direito. 
 Ao clicar no botão de adicionar teremos algumas opções que devem ser preenchidas. 
 
-![image](https://github.com/user-attachments/assets/d18a38de-e379-4adb-9ec6-5e04620ad76e)
+![image](https://github.com/user-attachments/assets/24dfb0a6-8bb7-4e6d-b5b4-633c76505c94)
 ![image](https://github.com/user-attachments/assets/e9275069-e119-45d2-b318-eb0e6a37a14c)
 
 
