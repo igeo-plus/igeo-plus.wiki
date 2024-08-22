@@ -2,7 +2,6 @@
 
 ### Introdução
 
-### Objetivo e problemática
 O aplicativo **iGeo+** tem como objetivo principal facilitar a realização de trabalhos de campo em áreas como geografia, geologia, geofísica e outras ciências ambientais e da terra. Ele oferece algumas funcionalidades, entre essas esta a descrição e acompanhamento de rotinas de campo, o que possibilita usuários diversos documentarem suas próprias observações de forma organizada, e atualizada, diretamente em seu dispositivo móvel. 
 
 Atualmente, durante trabalhos de campo muito longos, existe o risco da perda de dados anotados de forma manual em diversas folhas, pranchetas ou cadernos. Questões como as apresentadas serão resolvidas com o **IGeo+**, pois o mesmo permite a coleta de uma quantidade consideravel de dados sem que exista perda.
