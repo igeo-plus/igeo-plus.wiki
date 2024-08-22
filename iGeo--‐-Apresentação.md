@@ -7,10 +7,6 @@ O aplicativo **iGeo+** tem como objetivo principal facilitar a realização de t
 
 Atualmente, durante trabalhos de campo muito longos, existe o risco da perda de dados anotados de forma manual em diversas folhas, pranchetas ou cadernos. Questões como as apresentadas serão resolvidas com o **IGeo+**, pois o mesmo permite a coleta de uma quantidade consideravel de dados sem que exista perda.
 
-### Metodologia de desenvolvimento
-
-### Utilização
-
 ### Equipe
 
 * Cleuson de Oliveira Alves (STI - segurança da informação);
